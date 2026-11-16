@@ -432,7 +432,7 @@
             const password = prompt('Εισάγετε τον κωδικό για διαγραφή:');
             if (password === null) return;
             
-            if (password === '666') {
+            if (password === '123') {
                 try {
                     await deleteDoc(doc(db, "car_records", id));
                     alert('Η καταγραφή διαγράφηκε επιτυχώς.');
@@ -450,7 +450,7 @@
             const password = prompt('Εισάγετε τον κωδικό για καταχώρηση:');
             if (password === null) return;
 
-            if (password !== '666') {
+            if (password !== '123') {
                 alert('Λάθος κωδικός! Η καταγραφή ακυρώθηκε.');
                 return;
             }
